@@ -13,7 +13,7 @@ export default function Login() {
   const [message, setMessage] = useState('')
   const [color, setColor] = useState('')
 
-  function handleSubmit(event) {
+  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault()
     const isValidUser = users.some(
       user => user.username === username && user.password === password
